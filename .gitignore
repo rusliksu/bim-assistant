@@ -1,0 +1,23 @@
+# Data files (generated from IFC)
+*.ifc
+*.db
+bim_model.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
